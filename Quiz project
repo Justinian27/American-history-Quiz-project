@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <title>American History Quiz</title>
+        <link rel="stylesheet" href="Kustomizing.css">
+        <script src="AmericanHistoryQuizI.js"></script>
+    </head>
+     <body>  
+      
+     	<img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/washington-crosses-the-delaware?_a=BAVAZGID0"
+		id= "banner" width="620" height="300">
+      
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Surrender_of_Lord_Cornwallis.jpg"
+		id= "banner" width="620" height="300">
+		
+		 <img src="https://www.excelsior.edu/wp-content/uploads/2018/08/United-States-History_blog.png"
+		id= "banner" width="620" height="300">
+     
+        <label>Hello! Hope your ready to answer 25 True or false questions about American history, your knowledge will be tested!</label>
+        <div id="myDiv">      
+        </div>
+        
+        <div id="FirstQuestion">
+            1.America First Committee politcal group opposed aid to the allies in WW2      
+        </div>
+        <button type="submit" id="btnsubmit1">True</button>
+        <button type="submit" id="btnsubmit1">False</button>
+        
+        <div id="SecondQuestion">
+            2. Shirley Chisholm is known To be first African American woman to be elected in congress
+        </div>
+        <button type="submit" id="btnsubmit2">True</button>
+        <button type="submit" id="btnsubmit2">False</button>
+        
+        <div id="ThirdQuestion">
+            3. John Phillip Sousa Was the one who designated "The stars and stripes Forever"
+        </div>
+        <button type="submit" id="btnsubmit3">True</button>
+        <button type="submit" id="btnsubmit3">False</button>
+    </body>
+</html
